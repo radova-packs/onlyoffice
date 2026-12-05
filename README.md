@@ -14,9 +14,9 @@
 | -------------- | ----------------------------------------------------------------------------------------------- | 
 | Architecture   | x86_64 |     
 | Repository     | base                                                                                            |     
-| Upstream       | https://www.onlyoffice.com/                                                                       |     
+| Upstream       | https://www.onlyoffice.com/                                                                     |     
 | License(s)     |                                                                                                 |     
-| Maintainers    | Al Muhdil Karim, Kautsar                                                                        |     
+| Maintainers    | Al Muhdil Karim, Suyuthi Al Kautsar                                                             |     
 | Package Size   |                                                                                                 |     
 | Installed Sise |                                                                                                 |     
 | Last Buid      |                                                                                                 |     
